@@ -40,11 +40,9 @@ body{
   overflow-x:hidden;
 }
 
-/* ══════ SCREENS ══════ */
 .screen{display:none;min-height:100vh;}
 .screen.active{display:flex;flex-direction:column;}
 
-/* ══════ AUTH SCREEN ══════ */
 #authScreen{
   align-items:center;justify-content:center;
   background:linear-gradient(170deg, #060e1a 0%, #0a1e35 45%, #041a2e 100%);
@@ -170,7 +168,6 @@ body{
   border-radius:8px;padding:10px 14px;color:#ff8090;font-size:13px;margin-top:12px;display:none;
 }
 
-/* ══════ TOP BAR ══════ */
 .top-bar{
   background:rgba(2,10,22,0.9);
   border-bottom:1px solid var(--border2);
@@ -197,12 +194,10 @@ body{
 .top-btn.danger{border-color:rgba(255,50,80,0.25);color:rgba(255,100,120,0.8);}
 .top-btn.danger:hover{background:rgba(255,50,80,0.12);color:#ff6080;}
 
-/* ══════ GAME BODY ══════ */
 #gameScreen{background:var(--sky-top);}
 .game-body{display:flex;flex:1;overflow:hidden;}
 .game-left{flex:1;display:flex;flex-direction:column;overflow:hidden;}
 
-/* ══════ LAKE ══════ */
 .lake-wrap{
   flex:1;position:relative;min-height:280px;overflow:hidden;
   background:linear-gradient(180deg, #070f1c 0%, #0a2035 35%, #0a3550 65%, #041a2e 100%);
@@ -275,7 +270,6 @@ body{
   100%{opacity:0;transform:translate(-50%,-90%) scale(0.9) rotate(0deg);}
 }
 
-/* ══════ MINIGAME ══════ */
 .minigame-overlay{
   position:absolute;inset:0;background:rgba(2,8,18,0.88);
   display:flex;flex-direction:column;align-items:center;justify-content:center;
@@ -343,7 +337,6 @@ body{
   font-family:'Unbounded',sans-serif;font-size:18px;font-weight:700;color:var(--accent);
 }
 
-/* ══════ CONTROLS ══════ */
 .controls{
   background:rgba(2,8,18,0.85);
   border-top:1px solid var(--border2);
@@ -382,7 +375,6 @@ body{
 @keyframes waitPulse{0%,100%{box-shadow:0 4px 24px rgba(110,72,0,0.3);}50%{box-shadow:0 4px 40px rgba(255,180,0,0.5);}}
 .cast-btn.reeling{background:linear-gradient(135deg,#006600,#009900);}
 
-/* ══════ INVENTORY ══════ */
 .inventory{
   background:rgba(2,8,18,0.7);border-top:1px solid var(--border2);
   padding:14px 20px;
@@ -399,7 +391,6 @@ body{
 .inv-count{color:var(--accent);font-weight:700;font-size:12px;}
 .inv-empty{color:#1a4060;font-size:14px;}
 
-/* ══════ SIDE PANEL ══════ */
 .side-panel{
   background:rgba(2,6,16,0.92);border-left:1px solid var(--border2);
   width:240px;flex-shrink:0;padding:16px;overflow-y:auto;
@@ -419,7 +410,6 @@ body{
 .shop-item-price.cant{color:#4a3a10;}
 .shop-item-price.owned{color:var(--accent2);}
 
-/* ══════ LEADERBOARD PANEL ══════ */
 .lb-panel{
   background:rgba(2,6,16,0.92);border-left:1px solid var(--border2);
   width:220px;flex-shrink:0;padding:16px;overflow-y:auto;display:none;
@@ -438,7 +428,6 @@ body{
 .lb-name{flex:1;color:var(--text);}
 .lb-val{color:var(--accent);font-weight:700;}
 
-/* ══════ ADMIN SCREEN ══════ */
 #adminScreen{background:var(--admin-bg);}
 .admin-bar{
   background:rgba(0,0,0,0.7);border-bottom:1px solid var(--admin-border);
@@ -486,7 +475,6 @@ tr:hover td{background:rgba(200,0,255,0.04);}
 .edit-btn{padding:4px 10px;background:rgba(0,229,255,0.1);border:1px solid rgba(0,229,255,0.2);border-radius:6px;color:var(--accent);font-size:12px;cursor:pointer;font-family:'Exo 2',sans-serif;transition:all 0.2s;margin-right:5px;}
 .edit-btn:hover{background:rgba(0,229,255,0.2);}
 
-/* Fish editor */
 .fish-editor{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
 .fish-card{
   background:rgba(0,0,0,0.35);border:1px solid var(--admin-border);
@@ -500,9 +488,9 @@ tr:hover td{background:rgba(200,0,255,0.04);}
 .fish-info-tag{background:rgba(200,0,255,0.1);padding:2px 8px;border-radius:4px;color:#d080ff;}
 .fish-card-actions{display:flex;gap:8px;margin-top:8px;}
 
-/* Add fish form */
 .add-fish-form{
-  background:rgba(0,0,0,0.35);border:1px solid var(--admin-border);border-radius:12px;padding:20px;
+  background:rgba(0,0,0,0.35);border:1px solid var(--admin-border);
+  border-radius:12px;padding:20px;
 }
 .add-fish-title{font-family:'Unbounded',sans-serif;font-size:15px;color:#e060ff;margin-bottom:16px;}
 .af-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:14px;}
@@ -606,7 +594,6 @@ tr:hover td{background:rgba(200,0,255,0.04);}
 </head>
 <body>
 
-<!-- AUTH SCREEN -->
 <div id="authScreen" class="screen active">
   <div class="star-field"></div>
   <div class="moon"></div>
@@ -655,7 +642,6 @@ tr:hover td{background:rgba(200,0,255,0.04);}
   </div>
 </div>
 
-<!-- GAME SCREEN -->
 <div id="gameScreen" class="screen">
   <div class="top-bar">
     <div class="game-logo">🎣 Рибалка<span>ПРО</span></div>
@@ -768,7 +754,6 @@ tr:hover td{background:rgba(200,0,255,0.04);}
   </div>
 </div>
 
-<!-- ADMIN SCREEN -->
 <div id="adminScreen" class="screen">
   <div class="admin-bar">
     <div class="admin-logo">🔐 Адмін<span>-панель</span></div>
@@ -860,17 +845,11 @@ tr:hover td{background:rgba(200,0,255,0.04);}
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-/* ══════════════════════════════════════
-   SUPABASE CONFIG
-══════════════════════════════════════ */
 const SUPABASE_URL = 'https://kkppbymfqilfuwvanebk.supabase.co';
 const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtrcHBieW1mcWlsZnV3dmFuZWJrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk2OTYwNTEsImV4cCI6MjA5NTI3MjA1MX0.f0VNKlC8TwK6IJ3uzy15E4lclnpk5l3tWkE_qY9v120';
 
 const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-/* ══════════════════════════════════════
-   CONSTANTS & DATA
-══════════════════════════════════════ */
 const ADMIN_USER = 'Admin';
 const ADMIN_PASS = 'Admin12345';
 
@@ -913,6 +892,27 @@ const WEATHER_OPTIONS = [
   {icon:'🌫',label:'Туман на воді',bonus:1.15},
 ];
 
+const ROD_WEIGHT_CAP = {1:600, 2:3000, 3:10000, 4:30000, 5:999999};
+const FISH_IMAGES = {};
+
+let currentUser = null;
+let currentUserData = null;
+let gameState = 'idle';
+let castTimer = null;
+let currentWeather = WEATHER_OPTIONS[0];
+let editingFishId = null;
+let currentBait = null;
+
+let mgActive = false;
+let mgPos = 50;
+let mgVelocity = 0;
+let mgTarget = {left:35,width:30};
+let mgTimer = null;
+let mgTimeLeft = 5;
+let mgFish = null;
+let mgInterval = null;
+let mgTimerInterval = null;
+
 function getXpLevel(xp){
   let lvl=1;
   for(let i=1;i<XP_PER_LEVEL.length;i++){
@@ -928,39 +928,10 @@ function xpForFish(fish,baitItem){
   return Math.round(base*mult);
 }
 
-const ROD_WEIGHT_CAP = {1:600, 2:3000, 3:10000, 4:30000, 5:999999};
-const FISH_IMAGES = {}; // Images would be added separately
-
-/* ══════════════════════════════════════
-   GLOBAL STATE
-══════════════════════════════════════ */
-let currentUser = null;
-let currentUserData = null;
-let gameState = 'idle';
-let castTimer = null;
-let currentWeather = WEATHER_OPTIONS[0];
-let editingFishId = null;
-let currentBait = null;
-
-// Minigame state
-let mgActive = false;
-let mgPos = 50;
-let mgVelocity = 0;
-let mgTarget = {left:35,width:30};
-let mgTimer = null;
-let mgTimeLeft = 5;
-let mgFish = null;
-let mgInterval = null;
-let mgTimerInterval = null;
-
-/* ══════════════════════════════════════
-   SUPABASE HELPER FUNCTIONS
-══════════════════════════════════════ */
 async function initFishTypes() {
   const { data, error } = await supabase.from('fish_types').select('*');
   if (error) {
     console.error('Error loading fish types:', error);
-    // If table is empty, populate with default fish
     await populateDefaultFish();
     return DEFAULT_FISH;
   }
@@ -973,7 +944,8 @@ async function initFishTypes() {
 
 async function populateDefaultFish() {
   for (const fish of DEFAULT_FISH) {
-    await supabase.from('fish_types').upsert(fish, { onConflict: 'id' });
+    const { error } = await supabase.from('fish_types').upsert(fish, { onConflict: 'id' });
+    if (error) console.error('Error inserting fish:', error);
   }
 }
 
@@ -988,7 +960,8 @@ async function getFishTypes() {
 
 async function saveFishTypes(fishArray) {
   for (const fish of fishArray) {
-    await supabase.from('fish_types').upsert(fish, { onConflict: 'id' });
+    const { error } = await supabase.from('fish_types').upsert(fish, { onConflict: 'id' });
+    if (error) console.error('Error saving fish:', error);
   }
 }
 
@@ -997,9 +970,10 @@ async function getUserByLogin(login) {
     .from('game_users')
     .select('*')
     .eq('login', login)
-    .single();
-  if (error && error.code !== 'PGRST116') {
+    .maybeSingle();
+  if (error) {
     console.error('Error fetching user:', error);
+    return null;
   }
   return data;
 }
@@ -1034,10 +1008,7 @@ async function updateUserData(login, updates) {
     .eq('login', login)
     .select()
     .single();
-  if (error) {
-    console.error('Error updating user:', error);
-    throw error;
-  }
+  if (error) throw error;
   return data;
 }
 
@@ -1046,27 +1017,15 @@ async function getAllUsers() {
     .from('game_users')
     .select('*')
     .order('caught', { ascending: false });
-  if (error) {
-    console.error('Error fetching all users:', error);
-    return [];
-  }
+  if (error) return [];
   return data;
 }
 
-async function deleteUser(login) {
-  const { error } = await supabase
-    .from('game_users')
-    .delete()
-    .eq('login', login);
-  if (error) {
-    console.error('Error deleting user:', error);
-    throw error;
-  }
+async function deleteUserByLogin(login) {
+  const { error } = await supabase.from('game_users').delete().eq('login', login);
+  if (error) throw error;
 }
 
-/* ══════════════════════════════════════
-   XP & LEVEL HELPERS
-══════════════════════════════════════ */
 function updateXpUI(data) {
   const lvl = getXpLevel(data.xp || 0);
   const xpThis = getXpForLevel(lvl);
@@ -1076,9 +1035,6 @@ function updateXpUI(data) {
   document.getElementById('playerXpFill').style.width = pct + '%';
 }
 
-/* ══════════════════════════════════════
-   GAME STATE FUNCTIONS
-══════════════════════════════════════ */
 function setGameState(state) {
   gameState = state;
   const btn = document.getElementById('castBtn');
@@ -1122,7 +1078,6 @@ function setGameState(state) {
 }
 
 function addRipple() {
-  const bait = document.getElementById('baitEl');
   const line = document.getElementById('rodLine');
   const lakeWrap = document.getElementById('lakeWrap');
   const rodWrap = document.getElementById('rodWrap');
@@ -1136,14 +1091,10 @@ function addRipple() {
   setTimeout(() => { if (r.parentNode) r.parentNode.removeChild(r); }, 1300);
 }
 
-/* ══════════════════════════════════════
-   FISHING FLOW
-══════════════════════════════════════ */
 async function handleCast() {
   if (gameState !== 'idle') return;
   setGameState('casting');
   addRipple();
-  
   setTimeout(() => {
     setGameState('waiting');
     const baseWait = 2000 + Math.random() * 4000;
@@ -1185,14 +1136,10 @@ async function rollFish() {
   return null;
 }
 
-/* ══════════════════════════════════════
-   MINIGAME
-══════════════════════════════════════ */
 function startMinigame(fish) {
   mgFish = fish;
   mgActive = true;
   mgPos = 50;
-  mgVelocity = 0;
   
   const baseTime = fish.rarity === 'легендарна' ? 8 : fish.rarity === 'епічна' ? 10 : fish.rarity === 'рідкісна' ? 12 : 15;
   mgTimeLeft = baseTime;
@@ -1208,16 +1155,10 @@ function startMinigame(fish) {
   document.getElementById('mgTimer').dataset.weight = weight;
   document.getElementById('mgFishEmoji').textContent = '❓';
   document.getElementById('mgFishName').textContent = '??? • ???';
-  const imgEl = document.getElementById('mgFishImg');
-  imgEl.style.display = 'none';
-  imgEl.src = '';
   
   const tgt = document.getElementById('mgTarget');
   tgt.style.left = zoneLeft + '%';
   tgt.style.width = zoneWidth + '%';
-  tgt.style.background = 'rgba(0,255,120,0.18)';
-  tgt.style.borderLeft = '2px solid rgba(0,255,120,0.6)';
-  tgt.style.borderRight = '2px solid rgba(0,255,120,0.6)';
   
   updateMgBar();
   updateMgTimer();
@@ -1336,27 +1277,15 @@ function stopMinigame() {
   clearInterval(mgTimerInterval);
   mgActive = false;
   document.getElementById('minigameOverlay').classList.remove('active');
-  document.getElementById('mgFishEmoji').style.display = '';
   document.getElementById('mgFishEmoji').textContent = '❓';
   const imgEl = document.getElementById('mgFishImg');
   imgEl.style.display = 'none';
   imgEl.src = '';
 }
 
-/* ══════════════════════════════════════
-   CATCH FISH
-══════════════════════════════════════ */
 async function catchFish(fish, weight) {
   document.getElementById('mgFishEmoji').textContent = fish.emoji;
   document.getElementById('mgFishName').textContent = fish.name + ' • ' + formatWeight(weight);
-  if (FISH_IMAGES[fish.name]) {
-    const imgEl = document.getElementById('mgFishImg');
-    imgEl.src = FISH_IMAGES[fish.name];
-    imgEl.style.display = 'block';
-    document.getElementById('mgFishEmoji').style.display = 'none';
-  } else {
-    document.getElementById('mgFishEmoji').style.display = '';
-  }
   
   const flash = document.getElementById('catchFlash');
   flash.textContent = fish.emoji;
@@ -1365,7 +1294,6 @@ async function catchFish(fish, weight) {
   flash.classList.add('show');
   setTimeout(() => flash.classList.remove('show'), 1100);
   
-  // Update user data
   const updates = {
     caught: (currentUserData.caught || 0) + 1,
     coins: (currentUserData.coins || 0) + fish.coins,
@@ -1376,11 +1304,9 @@ async function catchFish(fish, weight) {
   };
   
   updates.inventory[fish.name] = (updates.inventory[fish.name] || 0) + 1;
-  
   const newLvl = getXpLevel(updates.xp);
   updates.xp_level = newLvl;
   
-  // Consume bait
   if (currentBait && currentUserData.bait && currentUserData.bait[currentBait.id] > 0) {
     const newBait = { ...currentUserData.bait };
     newBait[currentBait.id]--;
@@ -1395,28 +1321,23 @@ async function catchFish(fish, weight) {
   try {
     currentUserData = await updateUserData(currentUser, updates);
     
-    // Update UI
     document.getElementById('playerCoins').textContent = currentUserData.coins;
     document.getElementById('ctrlCaught').textContent = currentUserData.caught;
     document.getElementById('ctrlCoins').textContent = currentUserData.total_earned;
     document.getElementById('ctrlRecord').textContent = formatWeight(currentUserData.record);
     updateXpUI(currentUserData);
-    renderInventory(currentUserData);
+    await renderInventory(currentUserData);
     
     addCatchLog(fish, weight);
     
     const oldLvl = getXpLevel((currentUserData.xp || 0) - xpForFish(fish, currentBait));
     const rarClass = fish.rarity === 'легендарна' ? '🌟' : fish.rarity === 'епічна' ? '💜' : fish.rarity === 'рідкісна' ? '🔵' : '';
     showToast(rarClass + fish.emoji + ' ' + fish.name + ' ' + formatWeight(weight) + '  +' + fish.coins + '💰  +' + xpForFish(fish, currentBait) + '⭐');
-    
-    if (newLvl > oldLvl) {
-      setTimeout(() => showToast('🎉 Новий рівень! ' + newLvl + ' ⭐ Вітаємо!', 'info'), 1200);
-    }
+    if (newLvl > oldLvl) setTimeout(() => showToast('🎉 Новий рівень! ' + newLvl + ' ⭐ Вітаємо!', 'info'), 1200);
   } catch (error) {
     console.error('Error catching fish:', error);
     showToast('❌ Помилка при збереженні улову!', 'bad');
   }
-  
   setTimeout(() => setGameState('idle'), 900);
 }
 
@@ -1435,9 +1356,6 @@ function formatWeight(g) {
   return g + 'г';
 }
 
-/* ══════════════════════════════════════
-   INVENTORY RENDERING
-══════════════════════════════════════ */
 async function renderInventory(data) {
   const grid = document.getElementById('invGrid');
   const inv = data.inventory || {};
@@ -1458,12 +1376,8 @@ function getRarColor(r) {
   return { звичайна: '#80a0a8', рідкісна: '#4488ff', епічна: '#aa44ff', легендарна: '#ffaa00' }[r] || '#888';
 }
 
-/* ══════════════════════════════════════
-   SHOP FUNCTIONS
-══════════════════════════════════════ */
 async function renderShop(data) {
   const el = document.getElementById('shopItems');
-  const fishTypes = await getFishTypes();
   
   const rodHtml = `<div style="font-size:11px;color:var(--text-dim);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;margin-top:4px">🎣 Вудки</div>` +
     SHOP_ITEMS.map(item => {
@@ -1514,17 +1428,14 @@ async function buyBait(id) {
       bait: newBait,
       active_bait: newActiveBait
     });
-    
     if (!currentUserData.active_bait) {
       currentBait = item;
       document.getElementById('baitEl').textContent = item.emoji;
     }
-    
     document.getElementById('playerCoins').textContent = currentUserData.coins;
     await renderShop(currentUserData);
     showToast('✅ ' + item.name + ' куплено! ×' + (newBait[item.id]));
   } catch (error) {
-    console.error('Error buying bait:', error);
     showToast('❌ Помилка при купівлі!', 'bad');
   }
 }
@@ -1536,7 +1447,6 @@ async function equipBait(id) {
     showToast('❌ Немає цієї наживки', 'bad');
     return;
   }
-  
   try {
     currentUserData = await updateUserData(currentUser, { active_bait: id });
     currentBait = item;
@@ -1544,7 +1454,6 @@ async function equipBait(id) {
     await renderShop(currentUserData);
     showToast('✅ ' + item.name + ' обрано як активну наживку!');
   } catch (error) {
-    console.error('Error equipping bait:', error);
     showToast('❌ Помилка при виборі наживки!', 'bad');
   }
 }
@@ -1560,13 +1469,11 @@ async function buyItem(id) {
     showToast('❌ Недостатньо монет!', 'bad');
     return;
   }
-  
   try {
     currentUserData = await updateUserData(currentUser, {
       coins: currentUserData.coins - item.price,
       rod_level: item.rodLevel
     });
-    
     document.getElementById('playerCoins').textContent = currentUserData.coins;
     document.getElementById('playerLvl').textContent = currentUserData.rod_level;
     document.getElementById('ctrlRodLvl').textContent = currentUserData.rod_level;
@@ -1574,14 +1481,10 @@ async function buyItem(id) {
     await renderShop(currentUserData);
     showToast('✅ ' + item.name + ' куплено!');
   } catch (error) {
-    console.error('Error buying item:', error);
     showToast('❌ Помилка при купівлі!', 'bad');
   }
 }
 
-/* ══════════════════════════════════════
-   UI PANELS
-══════════════════════════════════════ */
 function toggleShop() {
   document.getElementById('gameBody').classList.toggle('panel-open');
   document.getElementById('gameBody').classList.remove('lb-open');
@@ -1614,21 +1517,25 @@ async function renderLeaderboard() {
     </div>`).join('');
 }
 
-/* ══════════════════════════════════════
-   WEATHER
-══════════════════════════════════════ */
 function rotateWeather() {
   currentWeather = WEATHER_OPTIONS[Math.floor(Math.random() * WEATHER_OPTIONS.length)];
   document.getElementById('weatherBadge').textContent = currentWeather.icon + ' ' + currentWeather.label;
 }
 
-/* ══════════════════════════════════════
-   AUTH FUNCTIONS
-══════════════════════════════════════ */
 function switchTab(tab) {
-  document.querySelectorAll('.tab-btn').forEach((b, i) => b.classList.toggle('active', (i === 0 && tab === 'login') || (i === 1 && tab === 'register')));
-  document.getElementById('loginForm').style.display = tab === 'login' ? 'block' : 'none';
-  document.getElementById('registerForm').style.display = tab === 'register' ? 'block' : 'none';
+  const loginBtn = document.querySelectorAll('.tab-btn')[0];
+  const registerBtn = document.querySelectorAll('.tab-btn')[1];
+  if (tab === 'login') {
+    loginBtn.classList.add('active');
+    registerBtn.classList.remove('active');
+    document.getElementById('loginForm').style.display = 'block';
+    document.getElementById('registerForm').style.display = 'none';
+  } else {
+    loginBtn.classList.remove('active');
+    registerBtn.classList.add('active');
+    document.getElementById('loginForm').style.display = 'none';
+    document.getElementById('registerForm').style.display = 'block';
+  }
   document.getElementById('loginError').style.display = 'none';
   document.getElementById('regError').style.display = 'none';
 }
@@ -1637,24 +1544,22 @@ function showError(id, msg) {
   const el = document.getElementById(id);
   el.textContent = msg;
   el.style.display = 'block';
+  setTimeout(() => { el.style.display = 'none'; }, 3000);
 }
 
 async function doLogin() {
   const user = document.getElementById('loginUser').value.trim();
   const pass = document.getElementById('loginPass').value;
-  
   if (!user || !pass) {
     showError('loginError', '❌ Введіть логін і пароль');
     return;
   }
-  
   if (user === ADMIN_USER && pass === ADMIN_PASS) {
     currentUser = ADMIN_USER;
     showScreen('adminScreen');
     loadAdminData();
     return;
   }
-  
   try {
     const userData = await getUserByLogin(user);
     if (!userData) {
@@ -1711,6 +1616,10 @@ async function doRegister() {
     showToast('✅ Реєстрація успішна! Тепер увійдіть.', 'info');
     switchTab('login');
     document.getElementById('loginUser').value = user;
+    document.getElementById('loginPass').value = '';
+    document.getElementById('regUser').value = '';
+    document.getElementById('regPass').value = '';
+    document.getElementById('regPass2').value = '';
   } catch (error) {
     console.error('Registration error:', error);
     showError('regError', '❌ Помилка реєстрації');
@@ -1735,14 +1644,10 @@ function showScreen(id) {
   document.getElementById(id).classList.add('active');
 }
 
-/* ══════════════════════════════════════
-   GAME INIT
-══════════════════════════════════════ */
 async function initGame() {
   if (!currentUserData) {
     currentUserData = await getUserByLogin(currentUser);
   }
-  
   document.getElementById('playerName').textContent = currentUser;
   document.getElementById('playerCoins').textContent = currentUserData.coins;
   document.getElementById('playerLvl').textContent = currentUserData.rod_level;
@@ -1764,15 +1669,11 @@ async function initGame() {
   } else {
     currentBait = null;
   }
-  
   await renderInventory(currentUserData);
   await renderShop(currentUserData);
   setGameState('idle');
 }
 
-/* ══════════════════════════════════════
-   ADMIN FUNCTIONS
-══════════════════════════════════════ */
 function switchAdminTab(tab) {
   document.querySelectorAll('.admin-tab').forEach((t, i) => t.classList.toggle('active', (i === 0 && tab === 'players') || (i === 1 && tab === 'fish')));
   document.getElementById('tabPlayers').classList.toggle('active', tab === 'players');
@@ -1783,7 +1684,6 @@ function switchAdminTab(tab) {
 async function loadAdminData() {
   const users = await getAllUsers();
   const fishTypes = await getFishTypes();
-  
   document.getElementById('adminTotal').textContent = users.length;
   document.getElementById('adminFishTypes').textContent = fishTypes.length;
   const totalFish = users.reduce((s, u) => s + (u.caught || 0), 0);
@@ -1863,7 +1763,7 @@ async function editUserXp(login) {
 async function deleteUserConfirm(login) {
   if (!confirm('Видалити гравця ' + login + '?')) return;
   try {
-    await deleteUser(login);
+    await deleteUserByLogin(login);
     if (login === currentUser) logout();
     loadAdminData();
     showToast('🗑 Гравця ' + login + ' видалено');
@@ -1995,9 +1895,6 @@ async function deleteFish(id) {
   showToast('🗑 ' + fish.name + ' видалено');
 }
 
-/* ══════════════════════════════════════
-   TOAST
-══════════════════════════════════════ */
 let toastTimer = null;
 function showToast(msg, type = '') {
   const t = document.getElementById('toast');
@@ -2008,12 +1905,8 @@ function showToast(msg, type = '') {
   toastTimer = setTimeout(() => { t.style.display = 'none'; }, 2800);
 }
 
-/* ══════════════════════════════════════
-   INITIALIZATION
-══════════════════════════════════════ */
 (async function init() {
   await initFishTypes();
-  
   const lake = document.getElementById('lakeWrap');
   const fishEmojis = ['🐟', '🐠', '🐡', '🫧', '🦈'];
   for (let i = 0; i < 5; i++) {
@@ -2023,7 +1916,6 @@ function showToast(msg, type = '') {
     f.style.cssText = `top:${45 + Math.random() * 45}%;font-size:${14 + Math.random() * 14}px;animation-duration:${8 + Math.random() * 14}s;animation-delay:${-Math.random() * 15}s;opacity:${0.3 + Math.random() * 0.4}`;
     lake.appendChild(f);
   }
-  
   setInterval(rotateWeather, 180000);
   rotateWeather();
 })();
